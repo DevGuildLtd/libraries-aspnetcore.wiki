@@ -1,0 +1,3 @@
+# BasicCrudPaginatedIndexActionHandler
+
+*TO BE DOCUMENTED*

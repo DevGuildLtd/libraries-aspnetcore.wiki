@@ -1,0 +1,3 @@
+# BasicCrudDetailsActionHandler
+
+*TO BE DOCUMENTED*

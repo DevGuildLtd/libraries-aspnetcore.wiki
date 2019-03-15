@@ -1,0 +1,3 @@
+# BasePaginatedFullCrudController
+
+*TO BE DOCUMENTED*

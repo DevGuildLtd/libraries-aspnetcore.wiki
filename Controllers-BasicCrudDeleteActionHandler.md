@@ -1,0 +1,3 @@
+# BasicCrudDeleteActionHandler
+
+*TO BE DOCUMENTED*

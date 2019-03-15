@@ -1,0 +1,3 @@
+# BaseBasicReadonlyCrudController
+
+*TO BE DOCUMENTED*

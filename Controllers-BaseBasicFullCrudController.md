@@ -1,0 +1,3 @@
+# BaseBasicFullCrudController
+
+*TO BE DOCUMENTED*
